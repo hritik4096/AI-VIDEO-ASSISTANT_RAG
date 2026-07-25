@@ -1,0 +1,151 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+.env
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+.env
+.env.*
+!.env.example
+
+# Python Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# FastAPI
+# ==========================
+*.db
+*.sqlite3
+
+# ==========================
+# React / Node.js
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build
+build/
+dist/
+.next/
+out/
+coverage/
+
+# ==========================
+# IDEs
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# AI / ML
+# ==========================
+models/
+checkpoints/
+weights/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+
+# FAISS / Chroma
+faiss_index/
+chroma_db/
+vectorstore/
+storage/
+
+# Whisper Cache
+.cache/
+whisper_cache/
+
+# Uploaded Videos & Audio
+uploads/
+temp/
+tmp/
+videos/
+audio/
+downloads/
+
+# Generated Outputs
+outputs/
+exports/
+transcripts/
+summaries/
+
+# ==========================
+# Secrets
+# ==========================
+secrets.json
+credentials.json
+service-account.json
+
+# API Keys
+config.py
+settings_local.py
+
+# ==========================
+# Docker
+# ==========================
+*.pid
+docker-compose.override.yml
+
+# ==========================
+# Misc
+# ==========================
+*.bak
+*.tmp
+*.temp
